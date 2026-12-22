@@ -1,0 +1,123 @@
+{
+  "raw_shape": [
+    19735,
+    29
+  ],
+  "raw_start": "2016-01-11 17:00:00",
+  "raw_end": "2016-05-27 18:00:00",
+  "duplicate": 0,
+  "missing": 0,
+  "bad_energy": 0,
+  "bad_rh": 0,
+  "bad_temp": 0,
+  "valid_days": 136,
+  "all_days": 138,
+  "excluded": [
+    {
+      "day": "2016-01-11 00:00:00",
+      "samples": 42,
+      "unique": 42,
+      "expected": 144,
+      "coverage_pct": 29.166666666666668,
+      "complete": false
+    },
+    {
+      "day": "2016-05-27 00:00:00",
+      "samples": 109,
+      "unique": 109,
+      "expected": 144,
+      "coverage_pct": 75.69444444444444,
+      "complete": false
+    }
+  ],
+  "daily_stats": {
+    "count": 136.0,
+    "mean": 14.025073529411763,
+    "std": 4.367499665470704,
+    "min": 5.4,
+    "25%": 10.8175,
+    "50%": 13.254999999999999,
+    "75%": 16.0825,
+    "max": 27.15
+  },
+  "outliers": {
+    "2016-03-25": 25.98,
+    "2016-04-04": 27.15,
+    "2016-04-22": 24.57,
+    "2016-05-13": 24.28
+  },
+  "weekdays_mean": 13.847244897959184,
+  "weekends_mean": 14.483684210526315,
+  "weekday_means": {
+    "0": 15.993157894736843,
+    "1": 12.546,
+    "2": 12.95,
+    "3": 13.022499999999999,
+    "4": 14.883684210526317,
+    "5": 15.299473684210525,
+    "6": 13.667894736842106
+  },
+  "monthly_means": {
+    "1": 13.888499999999997,
+    "2": 14.536206896551725,
+    "3": 13.961290322580643,
+    "4": 14.24,
+    "5": 13.388076923076925
+  },
+  "corr_weather": -0.009796043662881067,
+  "corr_lights": 0.28504990398379443,
+  "corr_lag1": 0.07633245955295746,
+  "corr_lag7": 0.12499319712450012,
+  "splits": {
+    "train": {
+      "n": 89,
+      "start": "2016-01-19",
+      "end": "2016-04-16"
+    },
+    "validation": {
+      "n": 20,
+      "start": "2016-04-17",
+      "end": "2016-05-06"
+    },
+    "test": {
+      "n": 20,
+      "start": "2016-05-07",
+      "end": "2016-05-26"
+    }
+  },
+  "thresholds": {
+    "low": 11.2,
+    "high": 16.48
+  },
+  "base": "lag_7",
+  "selected_ml": "HistGradientBoosting_full_2",
+  "validation_winner": "lag_7",
+  "features": [
+    "weekday_sin",
+    "weekday_cos",
+    "weekend",
+    "month",
+    "lag_1",
+    "lag_7",
+    "mean_3",
+    "mean_7",
+    "std_7",
+    "max_7",
+    "outdoor_mean_prev",
+    "outdoor_min_prev",
+    "outdoor_max_prev",
+    "outdoor_range_prev",
+    "humidity_mean_prev",
+    "humidity_std_prev",
+    "office_outdoor_gap_prev",
+    "lights_kwh_prev",
+    "heating_gap_prev",
+    "wind_mean_prev"
+  ],
+  "versions": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  }
+}
